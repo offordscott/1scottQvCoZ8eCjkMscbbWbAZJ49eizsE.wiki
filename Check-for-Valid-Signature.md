@@ -11,7 +11,7 @@ For example:
 
 Check if the signature below is “valid”.
 
-**How to Check for a Valid Signature in a Bitcoin Wallet:** _([watch this video clip](https://p194.p3.n0.cdn.getcloudapp.com/items/E0uKGEgP/386df68d-d178-45f8-a3c0-e671d896ef84.gif))_
+**How to Check for a Valid Signature in a Bitcoin Wallet:** [watch this video clip](https://p194.p3.n0.cdn.getcloudapp.com/items/E0uKGEgP/386df68d-d178-45f8-a3c0-e671d896ef84.gif)
 
 
 _A good signature means that the public key, message and signature all match and you’ve verified the real identity of the public key. If the signature is bad, cease communications with the sender of the message, go to Telegram and [seek public help](https://t.me/CryptoMiningScams)._
